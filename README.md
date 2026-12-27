@@ -1,3 +1,18 @@
+# HWiNFO Launcher: the same idea without AutoHotkey
+
+Some games' anti-cheat objects to AutoHotkey and asks you to close it. **[HWiNFO Launcher](launcher/)** does the same job as a small standalone Windows program instead.
+
+**[Download the installer](https://github.com/Kaan88/HWiNFO-12-hour-limit-refresh/releases/latest)**
+
+- Restarts HWiNFO after 11 hours, and waits up to 11 hours 58 minutes while something is fullscreen or you are using HWiNFO.
+- HWiNFO comes back hidden if it was hidden, otherwise behind the window you are using.
+- Joins a running HWiNFO, never forces it to close, and works with portable copies.
+- Can install HWiNFO updates through winget and open HWiNFO when you sign in.
+
+See its [README](launcher/README.md) for how it works and how to build it. The original AutoHotkey script is still here and described below.
+
+---
+
 Just a fork to revert the changes. 
 
 Kai of <a href="https://precisionplanit.com">PrecisionPlanIT.com</a> presents:

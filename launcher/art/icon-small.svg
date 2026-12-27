@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="484 484 520 520" width="1024" height="1024">
+  <!-- White outline -->
+  <circle cx="744" cy="744" r="260" fill="#FFFFFF"/>
+
+  <!-- Solid warm amber-orange badge disc -->
+  <circle cx="744" cy="744" r="218" fill="#F59315"/>
+
+  <!-- Thick clockwise circular refresh arrow -->
+  <path d="M 884.9 800.9 A 152 152 0 1 1 833.3 621.0" fill="none" stroke="#18181B" stroke-width="48" stroke-linecap="round"/>
+  <polygon points="878.8,663.9 853.3,566.3 787.5,656.9" fill="#18181B"/>
+
+  <!-- Single bold clock hand pointing straight to 12 -->
+  <rect x="726" y="642" width="36" height="102" rx="18" fill="#18181B"/>
+  <circle cx="744" cy="744" r="30" fill="#18181B"/>
+</svg>
